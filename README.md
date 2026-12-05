@@ -1,0 +1,1 @@
+# ym-product-images-05
